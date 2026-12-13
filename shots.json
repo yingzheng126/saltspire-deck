@@ -1,0 +1,6 @@
+[
+  { "name": "1-combat.jpg", "query": "?scene=combat" },
+  { "name": "2-map.jpg", "query": "?scene=map" },
+  { "name": "3-reward.jpg", "query": "?scene=reward" },
+  { "name": "4-boss.jpg", "query": "?scene=boss" }
+]
